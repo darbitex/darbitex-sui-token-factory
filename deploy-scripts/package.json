@@ -1,0 +1,19 @@
+{
+  "name": "darbitex-sui-token-factory-deploy-scripts",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Darbitex Sui Token Factory deploy scripts — smoke, seal, verify",
+  "scripts": {
+    "smoke": "ts-node smoke.ts",
+    "seal": "ts-node seal.ts",
+    "verify": "ts-node verify.ts"
+  },
+  "dependencies": {
+    "@mysten/sui": "^1.20.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}

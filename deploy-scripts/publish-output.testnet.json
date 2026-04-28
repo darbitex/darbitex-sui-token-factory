@@ -1,0 +1,12 @@
+{
+  "env": "testnet",
+  "tx_digest": "27KVofEdW9aghwum9udrqKTAncp2FNyjguesEz2PGJUc",
+  "package_id": "0x98ba2c1157b5335fd7a1e745e5f335eb618e6b3a7e3c766229e027f083eb3520",
+  "factory_registry_id": "0xe3a9ca182cffa0b0358284037e2e222a43fe0dc73b4e734e9c55adc747cfb706",
+  "origin_cap_id": "0x195973913a1477a3bee0452102e915f6d890a8243d634c45eb350d54097991bb",
+  "upgrade_cap_id": "0x6d0458ef1fd0be96a78104edc010e978ceac560d70f6232962956f5e1db5ff80",
+  "deployer_addr": "0x6915bc38bccd03a6295e9737143e4ef3318bcdc75be80a3114f317633bdd3304",
+  "published_at_epoch": "1083",
+  "seal_tx_digest": "4P8kmb2SKJ3KNaVA4ym7NPbKoZLoaCQspTf7A6zbVLui",
+  "sealed_at_ms": 1777403376747
+}

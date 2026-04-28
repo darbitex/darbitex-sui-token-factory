@@ -1,0 +1,12 @@
+{
+  "env": "mainnet",
+  "tx_digest": "GiTqcJB8M8rSTYrqm5kNqXFijMEJs6jECpzT9TQxGQiJ",
+  "package_id": "0xecc1e4904528453701abd873df637f8d2da3ab780dbcb33c36db005d7c920d89",
+  "factory_registry_id": "0x4cc55154df42b8bab323d7671fd504c444b49f8897bfd4f84f05826b9ccd42cf",
+  "origin_cap_id": "0xeac0536bc4e280e512967fcb6be64e657f031f6ee772a2b099794b0372d9fc51",
+  "upgrade_cap_id": "0xbbb49ce953c343c70eadca79a598be4d2f7b3ade8b50905b25a7406eb376cc6f",
+  "deployer_addr": "0x6915bc38bccd03a6295e9737143e4ef3318bcdc75be80a3114f317633bdd3304",
+  "published_at_epoch": "1111",
+  "seal_tx_digest": "Da1FsPSSJJakpqaxcfpZJWVjydCpA3kuSua47RQsQ49Q",
+  "sealed_at_ms": 1777405073823
+}

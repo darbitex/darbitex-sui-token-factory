@@ -1,0 +1,16 @@
+[package]
+name = "DarbitexSuiTokenFactory"
+version = "0.1.0"
+edition = "2024.beta"
+license = "Unlicense"
+authors = ["Rera", "Claude (Anthropic)"]
+
+[dependencies]
+Sui = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "6d4ec0b0621dd9555753c9ecd5be021b25a0d267", override = true }
+D = { local = "../d/sui" }
+
+[addresses]
+darbitex_sui_token_factory = "0x0"
+
+[dev-addresses]
+darbitex_sui_token_factory = "0xDABFAC"
